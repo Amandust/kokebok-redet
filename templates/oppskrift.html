@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ oppskrift.tittel }}</title>
+</head>
+<body>
+    <h1>{{ oppskrift.tittel }}</h1>
+    <p>{{ oppskrift.beskrivelse }}</p>
+
+    <h2>Ingredienser</h2>
+    <ul>
+        {% for ingrediens in oppskrift.ingredienser %}
+        <li>{{ ingrediens }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Fremgangsmåte</h2>
+    <p>{{ oppskrift.fremgangsmate }}</p>
+</body>
+</html>
