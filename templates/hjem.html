@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Kokeboka</title>
+</head>
+<body>
+    <h1>Kokeboka 🪺</h1>
+
+    <h2>Alle oppskrifter</h2>
+    <ul>
+        {% for oppskrift in oppskrifter %}
+        <li>{{ oppskrift.tittel }} – {{ oppskrift.beskrivelse }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
