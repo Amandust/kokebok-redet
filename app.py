@@ -27,5 +27,10 @@ oppskrifter = [
 def hjem():
     return render_template("hjem.html", oppskrifter=oppskrifter)
 
+@app.route("/oppskrift/<int:id>")
+def vis_oppskrift(id):
+    oppskrift = oppskrifter[id]
+    return render_template("oppskrift.html", oppskrift=oppskrift)
+
 if __name__ == "__main__":
     app.run(debug=True, port=5001)

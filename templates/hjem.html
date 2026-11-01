@@ -10,8 +10,7 @@
     <h2>Alle oppskrifter</h2>
     <ul>
         {% for oppskrift in oppskrifter %}
-        <li>{{ oppskrift.tittel }} – {{ oppskrift.beskrivelse }}</li>
-        {% endfor %}
+        <li><a href="/oppskrift/{{ loop.index0 }}">{{ oppskrift.tittel }}</a> – {{ oppskrift.beskrivelse }}</li>        {% endfor %}
     </ul>
 </body>
 </html>
