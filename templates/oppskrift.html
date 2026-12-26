@@ -12,7 +12,7 @@
 
     <h2>Ingredienser</h2>
     <ul>
-        {% for ingrediens in oppskrift.ingredienser %}
+        {% for ingrediens in oppskrift.ingredienser.splitlines() %}
         <li>{{ ingrediens }}</li>
         {% endfor %}
     </ul>
