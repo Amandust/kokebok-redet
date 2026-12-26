@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Ny oppskrift</title>
+</head>
+<body>
+    <a href="/">← Tilbake til alle oppskrifter</a>
+
+    <h1>Ny oppskrift</h1>
+
+    <!-- method="post" = send inn det brukeren har skrevet -->
+    <form method="post">
+        <!-- "for" og "id" kobler teksten til feltet.
+             "name" er navnet Python finner innholdet med. -->
+        <p>
+            <label for="tittel">Tittel</label><br>
+            <input type="text" id="tittel" name="tittel" required>
+        </p>
+        <p>
+            <label for="beskrivelse">Kort beskrivelse</label><br>
+            <input type="text" id="beskrivelse" name="beskrivelse">
+        </p>
+        <p>
+            <label for="ingredienser">Ingredienser (én per linje)</label><br>
+            <textarea id="ingredienser" name="ingredienser" rows="8" cols="40" required></textarea>
+        </p>
+        <p>
+            <label for="fremgangsmate">Fremgangsmåte</label><br>
+            <textarea id="fremgangsmate" name="fremgangsmate" rows="8" cols="40" required></textarea>
+        </p>
+        <button type="submit">Lagre oppskrift</button>
+    </form>
+</body>
+</html>

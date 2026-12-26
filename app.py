@@ -34,5 +34,10 @@ def vis_oppskrift(id):
     return render_template("oppskrift.html", oppskrift=oppskrift)
 
 
+@app.route("/oppskrift/ny")
+def ny_oppskrift():
+    return render_template("ny_oppskrift.html")
+
+
 if __name__ == "__main__":
     app.run(debug=True, port=5001)

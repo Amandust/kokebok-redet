@@ -6,11 +6,13 @@
 </head>
 <body>
     <h1>Kokeboka 🪺</h1>
+    <a href="/oppskrift/ny">+ Ny oppskrift</a>
 
     <h2>Alle oppskrifter</h2>
     <ul>
         {% for oppskrift in oppskrifter %}
         <li><a href="/oppskrift/{{ oppskrift.id }}">{{ oppskrift.tittel }}</a> – {{ oppskrift.beskrivelse }}</li>
-        {% endfor %}    </ul>
+        {% endfor %}
+    </ul>
 </body>
 </html>
